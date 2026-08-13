@@ -9,7 +9,7 @@ A lightweight Python utility designed to batch-process and transcode video files
 
 ## Prerequisites
 * Python 3.x installed on your system.
-* FFmpeg installed locally.
+* * FFmpeg installed locally, specifically placed in `C:\Tools\ffmpeg\` so that the executable is located at `C:\Tools\ffmpeg\bin\ffmpeg.exe`.
 
 ### Important Note for Windows Users
 Ensure that your `batch.bat` file is located in the same directory as `video.py`. If you choose to move the files, make sure the path references inside both the script and the batch file are updated to point to the correct locations.
